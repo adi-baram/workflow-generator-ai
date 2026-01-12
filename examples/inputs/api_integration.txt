@@ -1,0 +1,5 @@
+Build a workflow that fetches user data from the GitHub API.
+
+Steps:
+1. Manual trigger to start the workflow
+2. Make an HTTP GET request to https://api.github.com/users/octocat

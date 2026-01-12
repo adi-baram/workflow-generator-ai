@@ -1,0 +1,5 @@
+Create a webhook workflow that receives POST requests and forwards the data to an external API.
+
+The webhook should:
+1. Accept POST requests at /api/new-user
+2. Forward the received data to https://api.example.com/users using POST

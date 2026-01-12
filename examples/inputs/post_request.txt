@@ -1,0 +1,5 @@
+Create a manual workflow that posts data to an API endpoint.
+
+Steps:
+1. Manual trigger
+2. Make an HTTP POST request to https://jsonplaceholder.typicode.com/posts
